@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  /* Define a paleta primária (Dourado) */
+  --color-primary-50: #fbf8f0;
+  --color-primary-100: #f6eeda;
+  --color-primary-200: #ecdcb5;
+  --color-primary-300: #dec186;
+  --color-primary-400: #cca35d;
+  --color-primary-500: #bc9a55; /* Sua cor principal */
+  --color-primary-600: #a68146;
+  --color-primary-700: #8a663b;
+  --color-primary-800: #735436;
+  --color-primary-900: #624731;
+  --color-primary-950: #39271a;
+
+  /* Define a paleta neutra (Bege) */
+  --color-neutral-50: #f5ecdb; /* Seu fundo */
+  --color-neutral-100: #ece1cc;
+  --color-neutral-200: #d9c8a6;
+  --color-neutral-300: #c1a87b;
+  --color-neutral-400: #ae8d5a;
+  --color-neutral-500: #9c7849;
+  --color-neutral-900: #1c1917;
+}
+
+:root {
+  /* Força o Nuxt UI a usar as cores que acabamos de criar */
+  --ui-primary: var(--color-primary-500);
+  --ui-bg: var(--color-neutral-50);
+  --ui-text: var(--color-neutral-900);
+}
