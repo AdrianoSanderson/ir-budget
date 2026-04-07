@@ -1,75 +1,57 @@
-# Nuxt Minimal Starter
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+# IR Budget - Frontend
 
-## Setup
+Aplicação web para geração de orçamento de Imposto de Renda de forma automatizada.
 
-Make sure to install dependencies:
+O usuário responde algumas perguntas e recebe um valor estimado em tempo real, podendo seguir diretamente para contato via WhatsApp.
 
-```bash
-# npm
-npm install
+---
 
-# pnpm
-pnpm install
+## Preview
 
-# yarn
-yarn install
+![Início](https://github.com/AdrianoSanderson/ir-budget/blob/61f56a26aa9cfd1333fbc897265f4ffb3bc0667c/page1.png)
 
-# bun
-bun install
-```
+![Formulário](https://github.com/AdrianoSanderson/ir-budget/blob/61f56a26aa9cfd1333fbc897265f4ffb3bc0667c/page2.png)
 
-## Development Server
+![Resultado](https://github.com/AdrianoSanderson/ir-budget/blob/61f56a26aa9cfd1333fbc897265f4ffb3bc0667c/page3.png)
 
-Start the development server on `http://localhost:3000`:
 
-```bash
-# npm
-npm run dev
+## Tecnologias
 
-# pnpm
-pnpm dev
+- Nuxt 3
+- Vue 3
+- TypeScript
+- Nuxt UI
+- Maska (máscara de inputs)
+## Funcionalidades
 
-# yarn
-yarn dev
+- Formulário dinâmico com perguntas condicionais
+- Validação de campos obrigatórios
+- Máscara de telefone
+- Integração com API para cálculo do orçamento
+- Página de resultado com valor formatado
+- Redirecionamento para WhatsApp com mensagem automática
 
-# bun
-bun run dev
-```
+## Integração com API
 
-## Production
+O frontend consome uma API REST para:
 
-Build the application for production:
+- Enviar os dados do formulário
+- Receber o valor do orçamento
+## Autor
 
-```bash
-# npm
-npm run build
+- [@AdrianoSanderson](https://github.com/AdrianoSanderson)
 
-# pnpm
-pnpm build
+## Links
 
-# yarn
-yarn build
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
-# bun
-bun run build
-```
-
-Locally preview production build:
+## Instalação
 
 ```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
+  git clone https://github.com/seu-usuario/seu-repo-frontend.git
+  cd seu-repo-frontend
+  npm install
+  npm run dev
 ```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+    
